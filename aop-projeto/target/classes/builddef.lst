@@ -1,0 +1,17 @@
+-Xajruntimetarget:1.5
+-source
+17
+-target
+17
+-classpath
+/home/vscode/.m2/repository/org/aspectj/aspectjrt/1.9.22/aspectjrt-1.9.22.jar:/workspaces/learning/dio/c-plus-plus-developer/aop/bank-system-error-log/aop-projeto/target/classes
+-d
+/workspaces/learning/dio/c-plus-plus-developer/aop/bank-system-error-log/aop-projeto/target/classes
+-s
+/workspaces/learning/dio/c-plus-plus-developer/aop/bank-system-error-log/aop-projeto/target/generated-sources/aspectj-maven-plugin
+/workspaces/learning/dio/c-plus-plus-developer/aop/bank-system-error-log/aop-projeto/src/main/java/com/siddigo/aop/App.java
+/workspaces/learning/dio/c-plus-plus-developer/aop/bank-system-error-log/aop-projeto/src/main/java/com/siddigo/aop/aspects/SaldoAspect.java
+/workspaces/learning/dio/c-plus-plus-developer/aop/bank-system-error-log/aop-projeto/src/main/java/com/siddigo/aop/models/Conta.java
+/workspaces/learning/dio/c-plus-plus-developer/aop/bank-system-error-log/aop-projeto/src/main/java/com/siddigo/aop/models/ContaCorrente.java
+/workspaces/learning/dio/c-plus-plus-developer/aop/bank-system-error-log/aop-projeto/src/main/java/com/siddigo/aop/models/ContaInvestimento.java
+/workspaces/learning/dio/c-plus-plus-developer/aop/bank-system-error-log/aop-projeto/src/main/java/com/siddigo/aop/models/ContaPoupanca.java

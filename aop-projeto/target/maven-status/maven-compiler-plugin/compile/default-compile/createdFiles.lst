@@ -1,0 +1,6 @@
+com/siddigo/aop/App.class
+com/siddigo/aop/models/ContaPoupanca.class
+com/siddigo/aop/models/Conta.class
+com/siddigo/aop/models/ContaCorrente.class
+com/siddigo/aop/aspects/SaldoAspect.class
+com/siddigo/aop/models/ContaInvestimento.class
